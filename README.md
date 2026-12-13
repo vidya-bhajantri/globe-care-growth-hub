@@ -21,11 +21,9 @@ Medical tourism agencies juggle international enquiries across WhatsApp, email a
 | Settings | `/settings` | Account, AI safeguards, implemented vs planned |
 
 ## Architecture
-<<<<<<< HEAD
-The original brief asked for HTML + Express + JSON files + Gemini. This build uses the equivalent, production-ready stack Lovable runs:
-=======
-The original brief asked for HTML + Express + JSON files + Gemini. This build uses the equivalent, production-ready stack runs:
->>>>>>> origin/main
+
+The original brief asked for HTML + Express + JSON files + Gemini. This implementation uses the following technology stack and hosted services:
+
 - **Frontend:** React 19 + TanStack Router, Tailwind CSS, Lucide icons, Chart.js (`react-chartjs-2`).
 - **Backend:** TanStack Start server functions (`src/lib/*.functions.ts`) — the "API endpoints".
 - **Database:** Lovable Cloud (Postgres) with row-level security: anyone can submit an enquiry; only signed-in agency staff can read or change data.
