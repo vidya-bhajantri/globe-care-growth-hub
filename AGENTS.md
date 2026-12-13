@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Stack: TanStack Start + Lovable Cloud; the original Express/JSON/Gemini brief maps to server functions in src/lib/*.functions.ts, Cloud tables and the Lovable AI Gateway. Why: the platform runs this stack only.
+- All AI calls go through `runAI` in src/lib/ai.server.ts, which prepends the GUARDRAILS prompt. Why: one place enforces no-diagnosis/no-visa-advice rules.
+- Dashboard/analytics/Agency Intelligence numbers come from pure functions in src/lib/insights.ts (tested in src/test/insights.test.ts). Why: testable, never based on medical data.
+- Admin pages live under src/routes/_authenticated/; staff-only server functions use requireSupabaseAuth; only enquiry insert is public. Why: enquiries contain personal data.
